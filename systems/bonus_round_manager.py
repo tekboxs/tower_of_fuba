@@ -7,10 +7,10 @@ class BonusRoundManager:
         self.asset_loader = asset_loader
         self.is_active = False
         self.avatars = []
-        self.avatar_count = 3
+        self.avatar_count = 2
         self.spawn_distance = 150
-        self.chance_to_trigger = 0.2  # 20% de chance após cada onda
-        self.time_limit = 3.5  # 5 segundos
+        self.chance_to_trigger = 0.05  # 5% de chance após cada onda
+        self.time_limit = 2.5  # 5 segundos
         self.timer = 0.0
         
     def should_trigger(self):
